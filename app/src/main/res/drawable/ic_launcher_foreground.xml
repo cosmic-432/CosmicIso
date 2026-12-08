@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Scaled safely inside the 66dp adaptive icon safe zone (21..87) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+
+        <!-- Subtle tilted orbital ring -->
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="-24">
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M14,54 A40,15 0 1,0 94,54 A40,15 0 1,0 14,54 Z"
+                android:strokeWidth="3.2"
+                android:strokeColor="#CC8B7CFF" />
+        </group>
+
+        <!-- Clean circular ISO disc -->
+        <path
+            android:fillColor="#11151D"
+            android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+            android:strokeWidth="3.8"
+            android:strokeColor="#F5F7FA" />
+
+        <!-- Inner data track -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M54,36 A18,18 0 1,1 53.99,36 Z"
+            android:strokeWidth="1.6"
+            android:strokeColor="#669299A6" />
+
+        <!-- Subtle teal optical track arc -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M39,45 A18,18 0 0,1 65,39"
+            android:strokeWidth="2.8"
+            android:strokeColor="#55D6BE"
+            android:strokeLineCap="round" />
+
+        <!-- Spindle hole -->
+        <path
+            android:fillColor="#050609"
+            android:pathData="M54,46 A8,8 0 1,1 53.99,46 Z"
+            android:strokeWidth="2.6"
+            android:strokeColor="#F5F7FA" />
+
+        <!-- Cosmic 4-point star -->
+        <path
+            android:fillColor="#55D6BE"
+            android:pathData="M84,28 L86.3,34.2 L92.5,36.5 L86.3,38.8 L84,45 L81.7,38.8 L75.5,36.5 L81.7,34.2 Z" />
+    </group>
+</vector>

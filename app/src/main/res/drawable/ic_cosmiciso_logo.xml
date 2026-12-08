@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle tilted orbital ring (back & front ellipse) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-24">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M14,54 A40,15 0 1,0 94,54 A40,15 0 1,0 14,54 Z"
+            android:strokeWidth="2.6"
+            android:strokeColor="#B88B7CFF" />
+    </group>
+
+    <!-- Main circular ISO disc -->
+    <path
+        android:fillColor="#11151D"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#F5F7FA" />
+
+    <!-- Subtle inner data track -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36 A18,18 0 1,1 53.99,36 Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#599299A6" />
+
+    <!-- Subtle teal optical highlight arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,45 A18,18 0 0,1 65,39"
+        android:strokeWidth="2.4"
+        android:strokeColor="#55D6BE"
+        android:strokeLineCap="round" />
+
+    <!-- Inner spindle center -->
+    <path
+        android:fillColor="#050609"
+        android:pathData="M54,46.5 A7.5,7.5 0 1,1 53.99,46.5 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#F5F7FA" />
+
+    <!-- Small 4-point cosmic star along the upper-right orbit -->
+    <path
+        android:fillColor="#55D6BE"
+        android:pathData="M85,29 L86.9,34.1 L92,36 L86.9,37.9 L85,43 L83.1,37.9 L78,36 L83.1,34.1 Z" />
+</vector>

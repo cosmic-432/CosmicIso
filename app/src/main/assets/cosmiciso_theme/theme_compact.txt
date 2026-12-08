@@ -1,0 +1,124 @@
+# CosmicISO GRUB2 Boot Theme for Ventoy (Compact / 800x600 & 1024x768 Displays)
+# Compatible with Ventoy Official Theme Plugin (Legacy BIOS & UEFI)
+
+title-text: ""
+title-color: "#F5F7FA"
+message-color: "#9299A6"
+message-bg-color: "#050609"
+desktop-color: "#050609"
+desktop-image: "background.png"
+terminal-box: "terminal_box_*.png"
+terminal-left: "4%"
+terminal-top: "10%"
+terminal-width: "92%"
+terminal-height: "80%"
+
++ image {
+    left = 6%
+    top = 3%
+    width = 300
+    height = 63
+    file = "logo_compact.png"
+}
+
++ boot_menu {
+    left = 6%
+    top = 18%
+    width = 88%
+    height = 66%
+    menu_pixmap_style = "menu_*.png"
+    item_color = "#C8CED8"
+    selected_item_color = "#F5F7FA"
+    selected_item_pixmap_style = "select_*.png"
+    item_height = 30
+    item_padding = 8
+    item_spacing = 2
+    item_icon_space = 6
+    scrollbar = true
+    scrollbar_width = 6
+    scrollbar_thumb = "slider_*.png"
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 74%
+    top = 88%
+    width = 20%
+    height = 18
+    text = "@TIMEOUT_NOTIFICATION_SHORT@"
+    text_color = "#8B7CFF"
+    bar_style = "*"
+    highlight_style = "*"
+}
+
++ hbox {
+    left = 6%
+    top = 94%
+    width = 70%
+    height = 22
+    + label {
+        text = "@VTOY_HOTKEY_TIP@"
+        color = "#9299A6"
+        align = "left"
+    }
+}
+
++ hbox {
+    left = 6%
+    top = 88%
+    width = 25%
+    height = 20
+    + label {
+        text = "@VTOY_MEM_DISK@"
+        color = "#55D6BE"
+        align = "left"
+    }
+}
+
++ hbox {
+    left = 6%
+    top = 85%
+    width = 25%
+    height = 20
+    + label {
+        text = "@VTOY_ISO_RAW@"
+        color = "#8B7CFF"
+        align = "left"
+    }
+}
+
++ hbox {
+    left = 34%
+    top = 85%
+    width = 25%
+    height = 20
+    + label {
+        text = "@VTOY_GRUB2_MODE@"
+        color = "#8B7CFF"
+        align = "left"
+    }
+}
+
++ hbox {
+    left = 34%
+    top = 88%
+    width = 25%
+    height = 20
+    + label {
+        text = "@VTOY_WIMBOOT_MODE@"
+        color = "#55D6BE"
+        align = "left"
+    }
+}
+
++ hbox {
+    left = 74%
+    top = 10%
+    width = 20%
+    height = 20
+    + label {
+        text = "@VTOY_ISO_UEFI_DRV@"
+        color = "#55D6BE"
+        align = "right"
+    }
+}

@@ -1,0 +1,93 @@
+CosmicISO
+=========
+
+CosmicISO is an independent open-source Android multiboot USB manager and
+GRUB boot-theme package derived from Vendroid.
+
+CosmicISO is NOT an official Ventoy product and is not affiliated with or
+endorsed by the Ventoy project, Vendroid, or EtchDroid.
+
+CosmicISO is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License, version 3, as published by the
+Free Software Foundation. The license text is in the LICENSE file.
+
+CosmicISO is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for details.
+
+
+Upstream Derivation — Vendroid & EtchDroid
+==========================================
+
+Vendroid
+--------
+Copyright (C) 2026 Faisal Sumayli and Vendroid contributors.
+Licensed under the GNU General Public License, version 3.
+  https://github.com/xntsO/Vendroid
+
+CosmicISO reuses Vendroid's USB mass-storage SCSI driver, raw block device
+abstraction, MBR/GPT partition layout engine, exFAT formatter and up-case
+table, FAT16 VTOYEFI reader, Secure Boot inspector/toggler, Ventoy installer,
+updater, repair logic, Ventoy cleaner, and payload verification engine.
+
+EtchDroid
+---------
+Vendroid is a modified version of EtchDroid.
+Copyright (C) Davide Depau and EtchDroid contributors.
+Licensed under the GNU General Public License, version 3.
+  https://github.com/EtchDroid/EtchDroid
+  Derived from: commit e2eda57136d46fd3c465dee2e5ab31cdcb019a6e of 2026-07-03
+
+
+Third-party software
+====================
+
+Ventoy 1.1.18
+-------------
+This app carries unmodified boot files of official Ventoy release 1.1.18
+(tag v1.1.18, commit 6116894ab8abdf3ef8d43411a6732d34ee19214e) and writes
+them to your USB drive. Ventoy is under the GNU General Public License,
+version 3 or later, and contains other free software such as GRUB 2 and
+BusyBox. Its notice, license texts, and source lock are in
+third_party/ventoy/ and bundled inside the application.
+
+libusb 1.0.26
+-------------
+Uses libusb, covered by the GNU Lesser General Public License, version 2.1
+or later.
+  https://github.com/libusb/libusb/tree/4239bc3a50014b8e6a5a2a59df1fff3b7469543b
+License text: third_party/licenses/LGPL-2.1.txt
+
+libaums 0.10.0 and libusbcommunication 0.3.0
+--------------------------------------------
+Copyright (C) 2014-2019 Magnus Jahnen and contributors.
+Apache License, version 2.0.
+  https://github.com/magnusja/libaums/tree/af89120aa434ccd97b985a6d66420c1b7e30a1ad
+Adapted by EtchDroid and Vendroid in:
+  - massstorage/VendroidScsiBlockDevice.kt
+  - massstorage/VendroidUsbMassStorageDevice.kt
+License text: third_party/licenses/Apache-2.0.txt
+
+exfatprogs 1.2.2
+----------------
+The exFAT up-case table in ventoy/ExFatUpcaseTable.kt holds bytes from
+mkfs/upcase.c, Copyright (C) 2019 Namjae Jeon <linkinjeon@kernel.org>, under
+the GNU General Public License, version 2 or later (used under GPLv3).
+  https://github.com/exfatprogs/exfatprogs/blob/1.2.2/mkfs/upcase.c
+
+Libraries under the Apache License, version 2.0
+-----------------------------------------------
+  - AndroidX, Jetpack Compose, DataStore, DocumentFile, Material 3,
+    Copyright (C) The Android Open Source Project
+  - Kotlin standard library and kotlinx.coroutines,
+    Copyright (C) JetBrains s.r.o. and contributors
+License text: third_party/licenses/Apache-2.0.txt
+
+XZ for Java 1.10
+----------------
+Copyright (C) The XZ for Java authors and contributors.
+BSD Zero Clause License. https://tukaani.org/xz/java.html
+
+Fonts
+-----
+  - Space Grotesk, Inter, and JetBrains Mono (SIL Open Font License 1.1)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#050609"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" stroke="#1A2030" stroke-width="1.5"/>
+
+  <!-- Subtle tilted orbital ring -->
+  <ellipse cx="64" cy="64" rx="48" ry="18" transform="rotate(-24 64 64)" stroke="#8B7CFF" stroke-opacity="0.72" stroke-width="2.5"/>
+
+  <!-- Clean circular ISO disc -->
+  <circle cx="64" cy="64" r="30" fill="#11151D" stroke="#F5F7FA" stroke-width="3.2"/>
+  <circle cx="64" cy="64" r="20" stroke="#9299A6" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Subtle optical track arc -->
+  <path d="M 46 53 A 21 21 0 0 1 77 46" stroke="#55D6BE" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Inner spindle hole -->
+  <circle cx="64" cy="64" r="8.5" fill="#050609" stroke="#F5F7FA" stroke-width="2.2"/>
+
+  <!-- Small 4-point cosmic star positioned along the orbit -->
+  <path d="M 101 35 L 103.2 41.3 L 109.5 43.5 L 103.2 45.7 L 101 52 L 98.8 45.7 L 92.5 43.5 L 98.8 41.3 Z" fill="#55D6BE"/>
+</svg>

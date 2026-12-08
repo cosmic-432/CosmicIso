@@ -1,0 +1,6 @@
+{
+  "name": "CosmicISO",
+  "description": "Android multiboot USB manager based on Vendroid with a matching CosmicISO GRUB boot theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

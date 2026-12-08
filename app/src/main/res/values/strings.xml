@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">CosmicISO</string>
+    <string name="brand_subtitle">Your multiboot universe.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_usb_drives">USB Drives</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_refresh_usb">Refresh connected USB drives</string>
+
+    <!-- Home screen -->
+    <string name="no_usb_connected_title">No External USB Drive</string>
+    <string name="no_usb_connected_subtitle">Connect a USB flash drive via USB-C or OTG adapter</string>
+    <string name="action_grant_usb_access">Grant USB Access</string>
+    <string name="action_inspect_drive">Inspect Drive</string>
+    <string name="action_manage_usb">Manage USB</string>
+    <string name="action_install_theme_short">Boot Theme</string>
+    <string name="iso_workspace_title">Bootable ISO Workspace</string>
+    <string name="iso_workspace_description">Choose one or more ISO, IMG, WIM, or VHD images using Android\'s system file picker and copy them directly to your prepared Ventoy USB drive.</string>
+    <string name="action_select_iso_from_device">Select ISO from Device</string>
+    <string name="action_prepare_usb_to_copy">Connect a prepared Ventoy exFAT USB to copy</string>
+    <string name="selected_isos_header">Selected &amp; Recent ISO Files</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="no_isos_selected_hint">No ISO files selected yet. Tap \"Select ISO from Device\" to pick images from internal storage, SD cards, or document providers.</string>
+
+    <!-- USB Drives screen -->
+    <string name="usb_drives_title">USB Drives</string>
+    <string name="usb_drives_subtitle">Inspect, install, update, repair, and theme external Ventoy drives</string>
+    <string name="no_external_usb_detected">No external USB drives detected</string>
+    <string name="no_external_usb_instructions">Plug in an external USB Mass Storage drive via USB-C or OTG. CosmicISO strictly targets external USB drives and never modifies internal phone storage.</string>
+    <string name="action_rescan_usb">Rescan USB Bus</string>
+    <string name="pc_boot_experience_title">CosmicISO PC Boot Experience</string>
+    <string name="pc_boot_experience_subtitle">Minimal dark GRUB2 theme for BIOS &amp; UEFI boot menus</string>
+    <string name="pc_boot_theme_tech_note">Installs /ventoy/themes/cosmiciso/ and safely merges /ventoy/ventoy.json while preserving existing Ventoy plugins, hotkeys, and Secure Boot.</string>
+    <string name="action_install_boot_theme">Install CosmicISO Boot Theme</string>
+    <string name="action_reinstall_boot_theme">Reinstall CosmicISO Boot Theme</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Appearance, USB transfer engine, boot theme, and licenses</string>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="settings_appearance_description">Minimalist dark neumorphic surface by default, with light and system-adaptive options.</string>
+    <string name="settings_usb_engine_title">USB &amp; Ventoy Defaults</string>
+    <string name="settings_boot_theme_title">PC Boot Theme</string>
+    <string name="settings_licenses_title">Open-Source Licenses &amp; Notice</string>
+    <string name="non_affiliation_notice">CosmicISO is an independent open-source project derived from Vendroid and licensed under GNU GPL-3.0. CosmicISO is NOT an official Ventoy product and is not affiliated with or endorsed by the Ventoy project.</string>
+</resources>
